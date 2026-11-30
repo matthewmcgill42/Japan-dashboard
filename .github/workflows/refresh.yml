@@ -1,0 +1,59 @@
+name: Refresh Japan dashboard data
+
+on:
+  schedule:
+    - cron: "30 1,13 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Unit tests (parsers)
+        run: python -m pytest -q
+
+      - name: Download latest data from primary sources
+        run: python refresh.py | tee refresh_output.txt
+
+      - name: Show this run's log rows
+        if: always()
+        run: tail -n 8 data/refresh_log.csv
+
+      - name: Commit refreshed data
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if git diff --cached --quiet; then
+            echo "Nothing to commit"
+          else
+            git commit -m "Data refresh $(date -u +'%Y-%m-%d %H:%M UTC')"
+            git push
+          fi
+
+      - name: Keep the console output as evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: refresh-log-${{ github.run_id }}
+          path: |
+            refresh_output.txt
+            data/metadata.json
+            data/refresh_log.csv
