@@ -55,3 +55,11 @@ run_started_utc,series,status,latest_observation,message
 2026-12-05T21:26:27+00:00,policy_target,ok,2026-12-05,no new observations
 2026-12-05T21:26:27+00:00,yield_differential,ok,2026-12-03,no new observations
 2026-12-05T21:26:27+00:00,usdjpy,ok,2026-12-02,no new observations
+2026-12-06T09:21:01+00:00,gdp,ok,2026-07-01,no new observations
+2026-12-06T09:21:01+00:00,cpi,ok,2026-10-01,no new observations
+2026-12-06T09:21:01+00:00,unemployment,ok,2026-10-01,new data
+2026-12-06T09:21:01+00:00,industrial_production,ok,2026-09-01,no new observations
+2026-12-06T09:21:01+00:00,call_rate,ok,2026-12-02,no new observations
+2026-12-06T09:21:01+00:00,policy_target,ok,2026-12-06,new data
+2026-12-06T09:21:01+00:00,yield_differential,ok,2026-12-03,no new observations
+2026-12-06T09:21:01+00:00,usdjpy,ok,2026-12-02,no new observations
