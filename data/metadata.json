@@ -4,54 +4,54 @@
       "latest_observation": "2026-07-01",
       "latest_value": -0.7722489739885652,
       "rows": 91,
-      "last_success_utc": "2026-12-09T00:16:25+00:00"
+      "last_success_utc": "2026-12-09T13:25:33+00:00"
     },
     "cpi": {
       "latest_observation": "2026-10-01",
       "latest_value": 2.3833153115788708,
       "rows": 262,
-      "last_success_utc": "2026-12-09T00:16:27+00:00"
+      "last_success_utc": "2026-12-09T13:25:34+00:00"
     },
     "unemployment": {
       "latest_observation": "2026-10-01",
       "latest_value": 2.4,
       "rows": 274,
-      "last_success_utc": "2026-12-09T00:16:27+00:00"
+      "last_success_utc": "2026-12-09T13:25:34+00:00"
     },
     "industrial_production": {
       "latest_observation": "2026-10-01",
       "latest_value": 93.73797,
       "rows": 262,
-      "last_success_utc": "2026-12-09T00:16:27+00:00"
+      "last_success_utc": "2026-12-09T13:25:36+00:00"
     },
     "call_rate": {
       "latest_observation": "2026-12-07",
       "latest_value": 1.227,
       "rows": 5366,
-      "last_success_utc": "2026-12-09T00:16:28+00:00",
+      "last_success_utc": "2026-12-09T13:25:37+00:00",
       "boj_last_update": 20261209
     },
     "policy_target": {
       "latest_observation": "2026-12-09",
       "latest_value": 1.25,
       "rows": 8013,
-      "last_success_utc": "2026-12-09T00:16:30+00:00"
+      "last_success_utc": "2026-12-09T13:25:38+00:00"
     },
     "yield_differential": {
-      "latest_observation": "2026-12-07",
-      "latest_value": 2.239,
-      "rows": 5173,
-      "last_success_utc": "2026-12-09T00:16:30+00:00"
+      "latest_observation": "2026-12-08",
+      "latest_value": 2.2899999999999996,
+      "rows": 5174,
+      "last_success_utc": "2026-12-09T13:25:38+00:00"
     },
     "usdjpy": {
       "latest_observation": "2026-12-07",
       "latest_value": 160.66,
       "rows": 5366,
-      "last_success_utc": "2026-12-09T00:16:37+00:00",
+      "last_success_utc": "2026-12-09T13:25:45+00:00",
       "boj_last_update": 20261209
     }
   },
-  "last_successful_refresh_utc": "2026-12-09T00:16:39+00:00",
-  "last_attempt_utc": "2026-12-09T00:16:25+00:00",
+  "last_successful_refresh_utc": "2026-12-09T13:25:46+00:00",
+  "last_attempt_utc": "2026-12-09T13:25:33+00:00",
   "last_attempt_ok": true
 }
