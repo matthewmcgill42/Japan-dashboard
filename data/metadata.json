@@ -4,54 +4,54 @@
       "latest_observation": "2026-07-01",
       "latest_value": -0.7722489739885652,
       "rows": 91,
-      "last_success_utc": "2026-12-29T20:55:57+00:00"
+      "last_success_utc": "2026-12-30T08:25:03+00:00"
     },
     "cpi": {
       "latest_observation": "2026-11-01",
       "latest_value": 2.5743067971151223,
       "rows": 263,
-      "last_success_utc": "2026-12-29T20:55:58+00:00"
+      "last_success_utc": "2026-12-30T08:25:04+00:00"
     },
     "unemployment": {
       "latest_observation": "2026-10-01",
       "latest_value": 2.4,
       "rows": 274,
-      "last_success_utc": "2026-12-29T20:55:59+00:00"
+      "last_success_utc": "2026-12-30T08:25:04+00:00"
     },
     "industrial_production": {
       "latest_observation": "2026-10-01",
       "latest_value": 93.73797,
       "rows": 262,
-      "last_success_utc": "2026-12-29T20:55:59+00:00"
+      "last_success_utc": "2026-12-30T08:25:04+00:00"
     },
     "call_rate": {
-      "latest_observation": "2026-12-25",
+      "latest_observation": "2026-12-28",
       "latest_value": 1.477,
-      "rows": 5380,
-      "last_success_utc": "2026-12-29T20:55:59+00:00",
-      "boj_last_update": 20261229
+      "rows": 5381,
+      "last_success_utc": "2026-12-30T08:25:05+00:00",
+      "boj_last_update": 20261230
     },
     "policy_target": {
-      "latest_observation": "2026-12-29",
+      "latest_observation": "2026-12-30",
       "latest_value": 1.25,
-      "rows": 8033,
-      "last_success_utc": "2026-12-29T20:56:00+00:00"
+      "rows": 8034,
+      "last_success_utc": "2026-12-30T08:25:07+00:00"
     },
     "yield_differential": {
       "latest_observation": "2026-12-24",
       "latest_value": 2.266,
       "rows": 5186,
-      "last_success_utc": "2026-12-29T20:56:00+00:00"
+      "last_success_utc": "2026-12-30T08:25:07+00:00"
     },
     "usdjpy": {
-      "latest_observation": "2026-12-25",
-      "latest_value": 161.82,
-      "rows": 5380,
-      "last_success_utc": "2026-12-29T20:56:06+00:00",
-      "boj_last_update": 20261229
+      "latest_observation": "2026-12-28",
+      "latest_value": 162.68,
+      "rows": 5381,
+      "last_success_utc": "2026-12-30T08:25:12+00:00",
+      "boj_last_update": 20261230
     }
   },
-  "last_successful_refresh_utc": "2026-12-29T20:56:07+00:00",
-  "last_attempt_utc": "2026-12-29T20:55:57+00:00",
+  "last_successful_refresh_utc": "2026-12-30T08:25:13+00:00",
+  "last_attempt_utc": "2026-12-30T08:25:03+00:00",
   "last_attempt_ok": true
 }
